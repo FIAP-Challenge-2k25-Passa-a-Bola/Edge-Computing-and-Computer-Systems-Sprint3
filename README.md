@@ -29,6 +29,8 @@ O projeto utiliza os seguintes componentes principais:
 * **Display LCD I2C:** Exibe as métricas de BPM, SpO2, passos e pace em tempo real.
 * **Wi-Fi e HTTP:** Para a comunicação com a plataforma ThingSpeak.
 
+<img width="1433" height="679" alt="diagram" src="https://github.com/user-attachments/assets/6f322ab7-d377-4cc4-a812-e4a25b4e5b1f" />
+
 ---
 
 ## Funcionalidades do Código
@@ -94,7 +96,7 @@ Para executar o projeto, siga os passos abaixo:
 * **Canal ThingSpeak:** Visualize os dados coletados em tempo real no [ThingSpeak](https://thingspeak.mathworks.com/channels/3077785).
 * **Simulador Wokwi:** Acesse a simulação on-line do [projeto](https://wokwi.com/projects/442132410414247937).
 * **Acesso ao Código:** Acesse o arquivo do [código principal](./src/main.ino).
-* **Vídeo Explicativo:** Assista ao [vídeo explicativo]() sobre a solução.
+* **Vídeo Explicativo:** Assista ao [vídeo explicativo](https://youtu.be/JWS75vnbh7M) sobre a solução.
 * **Biblioteca MPU6050 (Adafruit):** Acesse a documentação e exemplos da biblioteca para o sensor [Adafruit MPU6050](https://github.com/adafruit/Adafruit_MPU6050).
 * **Biblioteca LCD I2C:** Encontre mais informações sobre a biblioteca para o display [LiquidCrystal I2C](https://github.com/johnrickman/LiquidCrystal_I2C).
 * **Documentação ESP32:** Consulte a documentação oficial do [ESP32](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html) para aprender mais sobre suas funcionalidades.
